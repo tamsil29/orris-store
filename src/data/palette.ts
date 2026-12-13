@@ -1,0 +1,38 @@
+import type { Colour } from "../types/product.ts";
+
+export const palette = {
+  ivory: { id: "ivory", name: "Ivory", hex: "#f3eee4" },
+  chalk: { id: "chalk", name: "Chalk", hex: "#e6e0d4" },
+  cream: { id: "cream", name: "Cream", hex: "#f4ecdf" },
+  white: { id: "white", name: "White", hex: "#f7f7f5" },
+  black: { id: "black", name: "Black", hex: "#161311" },
+  ink: { id: "ink", name: "Ink", hex: "#1c2433" },
+  midnight: { id: "midnight", name: "Midnight", hex: "#141820" },
+  camel: { id: "camel", name: "Camel", hex: "#c4a574" },
+  oat: { id: "oat", name: "Oat", hex: "#d9cbb6" },
+  sand: { id: "sand", name: "Sand", hex: "#dcc9a8" },
+  stone: { id: "stone", name: "Stone", hex: "#b7aea2" },
+  taupe: { id: "taupe", name: "Taupe", hex: "#9a8b7a" },
+  olive: { id: "olive", name: "Olive", hex: "#5c6148" },
+  forest: { id: "forest", name: "Forest", hex: "#2f3d32" },
+  bordeaux: { id: "bordeaux", name: "Bordeaux", hex: "#722838" },
+  blush: { id: "blush", name: "Blush", hex: "#e6c9c3" },
+  rust: { id: "rust", name: "Rust", hex: "#8d4b33" },
+  navy: { id: "navy", name: "Navy", hex: "#1c2740" },
+  charcoal: { id: "charcoal", name: "Charcoal", hex: "#3c3936" },
+  espresso: { id: "espresso", name: "Espresso", hex: "#3b2a22" },
+  chestnut: { id: "chestnut", name: "Chestnut", hex: "#7a4e34" },
+  dove: { id: "dove", name: "Dove", hex: "#c8c4be" },
+  heather: { id: "heather", name: "Heather", hex: "#a7a39d" },
+  slate: { id: "slate", name: "Slate", hex: "#5c656e" },
+  grey: { id: "grey", name: "Grey", hex: "#8d8883" },
+  powder: { id: "powder", name: "Powder", hex: "#c9d3dc" },
+  indigo: { id: "indigo", name: "Indigo", hex: "#2a365f" },
+  gold: { id: "gold", name: "Gold", hex: "#b8925a" },
+  silver: { id: "silver", name: "Silver", hex: "#c5c8cc" },
+  tortoiseshell: { id: "tortoiseshell", name: "Tortoiseshell", hex: "#6a3e2b" },
+  cognac: { id: "cognac", name: "Cognac", hex: "#8a4e32" },
+  cobalt: { id: "cobalt", name: "Cobalt", hex: "#1f4b86" },
+} as const satisfies Record<string, Colour>;
+
+export type ColourId = keyof typeof palette;
